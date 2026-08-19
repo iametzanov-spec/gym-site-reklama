@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IRON CLUB — Фитнес-клуб</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container header-inner">
+
+            <a href="#home" class="logo">
+                IRON<span>CLUB</span>
+            </a>
+
+            <nav class="nav">
+
+                <a href="#home"
+                   data-ru="Главная"
+                   data-kz="Басты бет">
+                    Главная
+                </a>
+
+                <a href="#programs"
+                   data-ru="Программы"
+                   data-kz="Бағдарламалар">
+                    Программы
+                </a>
+
+                <a href="#membership"
+                   data-ru="Абонементы"
+                   data-kz="Абонементтер">
+                    Абонементы
+                </a>
+
+                <a href="#shop"
+                   data-ru="Магазин"
+                   data-kz="Дүкен">
+                    Магазин
+                </a>
+
+                <a href="#contacts"
+                   data-ru="Контакты"
+                   data-kz="Байланыс">
+                    Контакты
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <div class="language">
+
+                    <button id="ruBtn" class="language-btn active">
+                        RU
+                    </button>
+
+                    <button id="kzBtn" class="language-btn">
+                        KZ
+                    </button>
+
+                </div>
+
+                <button class="cart-button" id="cartButton">
+                    🛒
+                    <span id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <p class="hero-label"
+                       data-ru="ФИТНЕС-КЛУБ В АЛМАТЫ"
+                       data-kz="АЛМАТЫДАҒЫ ФИТНЕС-КЛУБ">
+                        ФИТНЕС-КЛУБ В АЛМАТЫ
+                    </p>
+
+                    <h1
+                        data-ru="Стань сильнее. Стань лучше."
+                        data-kz="Күшті бол. Жақсырақ бол.">
+                        Стань сильнее.<br>
+                        Стань лучше.
+                    </h1>
+
+                    <p class="hero-description"
+                       data-ru="Современный зал, профессиональные тренеры и всё необходимое для твоего прогресса."
+                       data-kz="Заманауи зал, кәсіби жаттықтырушылар және нәтижеге жетуге қажетті барлық жағдай.">
+                        Современный зал, профессиональные тренеры
+                        и всё необходимое для твоего прогресса.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#membership"
+                           class="btn btn-primary"
+                           data-ru="Выбрать абонемент"
+                           data-kz="Абонемент таңдау">
+                            Выбрать абонемент
+                        </a>
+
+                        <a href="#shop"
+                           class="btn btn-secondary"
+                           data-ru="Магазин"
+                           data-kz="Дүкен">
+                            Магазин
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRAMS -->
+
+        <section class="programs" id="programs">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p
+                        data-ru="ТРЕНИРОВКИ"
+                        data-kz="ЖАТТЫҒУЛАР">
+                        ТРЕНИРОВКИ
+                    </p>
+
+                    <h2
+                        data-ru="Выбирай свой формат"
+                        data-kz="Өзіңе лайық бағытты таңда">
+                        Выбирай свой формат
+                    </h2>
+
+                </div>
+
+
+                <div class="program-grid">
+
+
+                    <div class="program-card">
+
+                        <span>01</span>
+
+                        <h3
+                            data-ru="Тренажёрный зал"
+                            data-kz="Жаттығу залы">
+                            Тренажёрный зал
+                        </h3>
+
+                        <p
+                            data-ru="Современное оборудование для самостоятельных тренировок."
+                            data-kz="Жеке жаттығуға арналған заманауи жабдықтар.">
+                            Современное оборудование для самостоятельных тренировок.
+                        </p>
+
+                    </div>
+
+
+                    <div class="program-card">
+
+                        <span>02</span>
+
+                        <h3
+                            data-ru="Персональный тренер"
+                            data-kz="Жеке жаттықтырушы">
+                            Персональный тренер
+                        </h3>
+
+                        <p
+                            data-ru="Индивидуальная программа и контроль твоего результата."
+                            data-kz="Жеке бағдарлама және нәтижеңді бақылау.">
+                            Индивидуальная программа и контроль твоего результата.
+                        </p>
+
+                    </div>
+
+
+                    <div class="program-card">
+
+                        <span>03</span>
+
+                        <h3
+                            data-ru="Функциональный тренинг"
+                            data-kz="Функционалды жаттығу">
+                            Функциональный тренинг
+                        </h3>
+
+                        <p
+                            data-ru="Сила, выносливость, скорость и координация."
+                            data-kz="Күш, төзімділік, жылдамдық және координация.">
+                            Сила, выносливость, скорость и координация.
+                        </p>
+
+                    </div>
+
+
+                    <div class="program-card">
+
+                        <span>04</span>
+
+                        <h3
+                            data-ru="Бокс"
+                            data-kz="Бокс">
+                            Бокс
+                        </h3>
+
+                        <p
+                            data-ru="Тренировки для силы, реакции и уверенности."
+                            data-kz="Күш, реакция және сенімділікке арналған жаттығулар.">
+                            Тренировки для силы, реакции и уверенности.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMBERSHIP -->
+
+        <section class="membership" id="membership">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p
+                        data-ru="АБОНЕМЕНТЫ"
+                        data-kz="АБОНЕМЕНТТЕР">
+                        АБОНЕМЕНТЫ
+                    </p>
+
+                    <h2
+                        data-ru="Начни сегодня"
+                        data-kz="Бүгін баста">
+                        Начни сегодня
+                    </h2>
+
+                </div>
+
+
+                <div class="membership-grid">
+
+
+                    <div class="membership-card">
+
+                        <h3
+                            data-ru="START"
+                            data-kz="START">
+                            START
+                        </h3>
+
+                        <strong>19 900 ₸</strong>
+
+                        <span
+                            data-ru="в месяц"
+                            data-kz="айына">
+                            в месяц
+                        </span>
+
+                        <ul>
+
+                            <li
+                                data-ru="Доступ в зал"
+                                data-kz="Залға кіру">
+                                Доступ в зал
+                            </li>
+
+                            <li
+                                data-ru="08:00 — 18:00"
+                                data-kz="08:00 — 18:00">
+                                08:00 — 18:00
+                            </li>
+
+                            <li
+                                data-ru="Раздевалка"
+                                data-kz="Киім ауыстыратын бөлме">
+                                Раздевалка
+                            </li>
+
+                        </ul>
+
+                        <button class="membership-button"
+                                data-ru="Выбрать"
+                                data-kz="Таңдау">
+                            Выбрать
+                        </button>
+
+                    </div>
+
+
+                    <div class="membership-card popular">
+
+                        <div class="popular-label"
+                             data-ru="ПОПУЛЯРНЫЙ"
+                             data-kz="ТАНЫМАЛ">
+                            ПОПУЛЯРНЫЙ
+                        </div>
+
+                        <h3>PRO</h3>
+
+                        <strong>29 900 ₸</strong>
+
+                        <span
+                            data-ru="в месяц"
+                            data-kz="айына">
+                            в месяц
+                        </span>
+
+                        <ul>
+
+                            <li
+                                data-ru="Доступ 24/7"
+                                data-kz="24/7 қолжетімділік">
+                                Доступ 24/7
+                            </li>
+
+                            <li
+                                data-ru="Все зоны клуба"
+                                data-kz="Клубтың барлық аймағы">
+                                Все зоны клуба
+                            </li>
+
+                            <li
+                                data-ru="Сауна"
+                                data-kz="Сауна">
+                                Сауна
+                            </li>
+
+                            <li
+                                data-ru="1 тренировка с тренером"
+                                data-kz="Жаттықтырушымен 1 жаттығу">
+                                1 тренировка с тренером
+                            </li>
+
+                        </ul>
+
+                        <button class="membership-button"
+                                data-ru="Выбрать"
+                                data-kz="Таңдау">
+                            Выбрать
+                        </button>
+
+                    </div>
+
+
+                    <div class="membership-card">
+
+                        <h3>ULTRA</h3>
+
+                        <strong>49 900 ₸</strong>
+
+                        <span
+                            data-ru="в месяц"
+                            data-kz="айына">
+                            в месяц
+                        </span>
+
+                        <ul>
+
+                            <li
+                                data-ru="Доступ 24/7"
+                                data-kz="24/7 қолжетімділік">
+                                Доступ 24/7
+                            </li>
+
+                            <li
+                                data-ru="Персональный тренер"
+                                data-kz="Жеке жаттықтырушы">
+                                Персональный тренер
+                            </li>
+
+                            <li
+                                data-ru="Сауна"
+                                data-kz="Сауна">
+                                Сауна
+                            </li>
+
+                            <li
+                                data-ru="Гостевой визит"
+                                data-kz="Қонаққа шақыру">
+                                Гостевой визит
+                            </li>
+
+                        </ul>
+
+                        <button class="membership-button"
+                                data-ru="Выбрать"
+                                data-kz="Таңдау">
+                            Выбрать
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP -->
+
+        <section class="shop" id="shop">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p
+                        data-ru="SPORT NUTRITION"
+                        data-kz="СПОРТТЫҚ ТАМАҚТАНУ">
+                        SPORT NUTRITION
+                    </p>
+
+                    <h2
+                        data-ru="Магазин спортпита"
+                        data-kz="Спорттық тағам дүкені">
+                        Магазин спортпита
+                    </h2>
+
+                </div>
+
+
+                <div class="shop-grid">
+
+
+                    <!-- PROTEIN -->
+
+                    <div class="product-card">
+
+                        <div class="product-image protein"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="ПРОТЕИН"
+                                  data-kz="ПРОТЕИН">
+                                ПРОТЕИН
+                            </span>
+
+                            <h3>
+                                Whey Protein
+                            </h3>
+
+                            <p
+                                data-ru="Сывороточный протеин 900 г"
+                                data-kz="Сарысу ақуызы 900 г">
+                                Сывороточный протеин 900 г
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>18 900 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Whey Protein"
+                                    data-price="18900"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CREATINE -->
+
+                    <div class="product-card">
+
+                        <div class="product-image creatine"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="КРЕАТИН"
+                                  data-kz="КРЕАТИН">
+                                КРЕАТИН
+                            </span>
+
+                            <h3>
+                                Creatine
+                            </h3>
+
+                            <p
+                                data-ru="Креатин моногидрат 300 г"
+                                data-kz="Креатин моногидраты 300 г">
+                                Креатин моногидрат 300 г
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>12 900 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Creatine"
+                                    data-price="12900"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRE WORKOUT -->
+
+                    <div class="product-card">
+
+                        <div class="product-image preworkout"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="ПРЕДТРЕНИК"
+                                  data-kz="ЖАТТЫҒУ АЛДЫНДАҒЫ ҚОСПА">
+                                ПРЕДТРЕНИК
+                            </span>
+
+                            <h3>
+                                Pre Workout
+                            </h3>
+
+                            <p
+                                data-ru="Энергия и концентрация перед тренировкой"
+                                data-kz="Жаттығу алдындағы энергия мен концентрация">
+                                Энергия и концентрация перед тренировкой
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>14 900 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Pre Workout"
+                                    data-price="14900"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- GAINER -->
+
+                    <div class="product-card">
+
+                        <div class="product-image gainer"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="ГЕЙНЕР"
+                                  data-kz="ГЕЙНЕР">
+                                ГЕЙНЕР
+                            </span>
+
+                            <h3>
+                                Mass Gainer
+                            </h3>
+
+                            <p
+                                data-ru="Для набора массы 1 кг"
+                                data-kz="Салмақ қосуға арналған 1 кг">
+                                Для набора массы 1 кг
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>16 900 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Mass Gainer"
+                                    data-price="16900"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BARS -->
+
+                    <div class="product-card">
+
+                        <div class="product-image bars"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="БАТОНЧИК"
+                                  data-kz="БАТОНЧИК">
+                                БАТОНЧИК
+                            </span>
+
+                            <h3>
+                                Protein Bar
+                            </h3>
+
+                            <p
+                                data-ru="Протеиновый батончик"
+                                data-kz="Протеинді батончик">
+                                Протеиновый батончик
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>1 490 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Protein Bar"
+                                    data-price="1490"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SHAKER -->
+
+                    <div class="product-card">
+
+                        <div class="product-image shaker"></div>
+
+                        <div class="product-info">
+
+                            <span class="product-category"
+                                  data-ru="АКСЕССУАР"
+                                  data-kz="АКСЕССУАР">
+                                АКСЕССУАР
+                            </span>
+
+                            <h3>
+                                Shaker
+                            </h3>
+
+                            <p
+                                data-ru="Спортивный шейкер 700 мл"
+                                data-kz="700 мл спорттық шейкер">
+                                Спортивный шейкер 700 мл
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong>3 990 ₸</strong>
+
+                                <button
+                                    class="add-to-cart"
+                                    data-product="Shaker"
+                                    data-price="3990"
+                                    data-ru="В корзину"
+                                    data-kz="Себетке">
+                                    В корзину
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTS -->
+
+        <section class="contacts" id="contacts">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p
+                        data-ru="КОНТАКТЫ"
+                        data-kz="БАЙЛАНЫС">
+                        КОНТАКТЫ
+                    </p>
+
+                    <h2
+                        data-ru="Ждём тебя в клубе"
+                        data-kz="Сені клубта күтеміз">
+                        Ждём тебя в клубе
+                    </h2>
+
+                </div>
+
+                <div class="contact-grid">
+
+                    <div>
+                        <span>📍</span>
+
+                        <h3
+                            data-ru="Алматы, Казахстан"
+                            data-kz="Алматы, Қазақстан">
+                            Алматы, Казахстан
+                        </h3>
+                    </div>
+
+                    <div>
+                        <span>📞</span>
+
+                        <h3>
+                            +7 700 000 00 00
+                        </h3>
+                    </div>
+
+                    <div>
+                        <span>🕐</span>
+
+                        <h3
+                            data-ru="Круглосуточно"
+                            data-kz="Тәулік бойы">
+                            Круглосуточно
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="logo">
+                IRON<span>CLUB</span>
+            </div>
+
+            <p
+                data-ru="Твоя сила начинается здесь."
+                data-kz="Сенің күшің осы жерден басталады.">
+                Твоя сила начинается здесь.
+            </p>
+
+            <div class="footer-bottom">
+                © 2026 IRON CLUB
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- CART -->
+
+    <aside class="cart" id="cart">
+
+        <div class="cart-header">
+
+            <h2
+                data-ru="Корзина"
+                data-kz="Себет">
+                Корзина
+            </h2>
+
+            <button id="closeCart">
+                ×
+            </button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+
+            <span
+                data-ru="Итого"
+                data-kz="Барлығы">
+                Итого
+            </span>
+
+            <strong id="cartTotal">
+                0 ₸
+            </strong>
+
+        </div>
+
+        <button class="checkout"
+                data-ru="Оформить заказ"
+                data-kz="Тапсырыс беру">
+            Оформить заказ
+        </button>
+
+    </aside>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
